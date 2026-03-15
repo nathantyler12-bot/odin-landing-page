@@ -1,0 +1,33 @@
+body {
+    font-family: Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.header, .footer, .hero-section {
+    background-color: #1f2937;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    color: #f9faf8;
+    font-weight: 900;
+    padding: 16px 160px 16px 160px;
+    font-size: 24px;
+}
+
+.header ul {
+    display: flex;
+    font-size: 18px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    gap: 16px;
+    font-weight: normal;
+}
+
+a {
+    text-decoration: none;
+    color: #e5e7eb;
+}
