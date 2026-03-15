@@ -13,7 +13,7 @@ body {
     justify-content: space-between;
     color: #f9faf8;
     font-weight: 900;
-    padding: 16px 160px 16px 160px;
+    padding: 16px 160px 40px 160px;
     font-size: 24px;
 }
 
@@ -30,4 +30,41 @@ body {
 a {
     text-decoration: none;
     color: #e5e7eb;
+}
+
+.hero-section {
+    display: flex;
+    padding: 40px 160px 40px 160px;
+    font-size: 18px;
+    color: #e5e7eb;
+    gap: 60px;
+}
+
+.mid {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-section h1 {
+    color: #f9faf8;
+    font-size: 48px;
+    font-family: 900;
+}
+
+.hero-section img {
+    min-width: 0;
+    width: 75%;
+    height: auto;
+    box-shadow: 2px 4px 16px rgba(0,0,0,.06);
+    border-radius: 15px;
+}
+
+button {
+    flex-grow: 0;
+    width: 100px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: #3882f6;
+    color: #f9faf8;
+    border: none;
 }
