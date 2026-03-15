@@ -2,6 +2,7 @@ body {
     font-family: Roboto, sans-serif;
     display: flex;
     flex-direction: column;
+    margin: 0
 }
 
 .header, .footer, .hero-section {
@@ -40,7 +41,7 @@ a {
     gap: 60px;
 }
 
-.mid {
+.hero-section-mid {
     display: flex;
     flex-direction: column;
 }
@@ -67,4 +68,39 @@ button {
     background-color: #3882f6;
     color: #f9faf8;
     border: none;
+}
+
+.info-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-section h1 {
+    display: flex;
+    color: #1f2937;
+    font-size: 36px;
+    font-weight: 900;
+    justify-content: center;
+}
+
+
+.info-section-mid {
+    display: flex;
+    flex-wrap: wrap;
+    flex-grow: 0;
+    flex-direction: row;
+    gap: 48px;
+    justify-content: center;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+    height: 150px;
+}
+
+.card img {
+    min-width: none;
+    width: 100px;
 }
