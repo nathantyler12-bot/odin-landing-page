@@ -7,12 +7,12 @@ body {
 
 .header, .footer, .hero-section {
     background-color: #1f2937;
+    color: #f9faf8;
 }
 
 .header {
     display: flex;
     justify-content: space-between;
-    color: #f9faf8;
     font-weight: 900;
     padding: 16px 160px 40px 160px;
     font-size: 24px;
@@ -54,7 +54,7 @@ a {
 
 .hero-section img {
     min-width: 0;
-    width: 75%;
+    width: 50%;
     height: auto;
     box-shadow: 2px 4px 16px rgba(0,0,0,.06);
     border-radius: 15px;
@@ -70,24 +70,24 @@ button {
     border: none;
 }
 
-.info-section {
+ .info-section {
     display: flex;
     flex-direction: column;
-}
+} 
 
-.info-section h1 {
+ .info-section h1 {
     display: flex;
     color: #1f2937;
     font-size: 36px;
     font-weight: 900;
     justify-content: center;
-}
+} 
 
 
 .info-section-mid {
     display: flex;
     flex-wrap: wrap;
-    flex-grow: 0;
+    flex-grow: auto;
     flex-direction: row;
     gap: 48px;
     justify-content: center;
@@ -97,10 +97,29 @@ button {
     display: flex;
     flex-direction: column;
     width: 150px;
-    height: 150px;
 }
 
 .card img {
     min-width: none;
     width: 100px;
+    margin: auto;
 }
+
+.attribution a {
+    color: #1f2937;
+    text-decoration: underline;
+}
+
+.attribution {
+    font-size: 10px;
+    text-align: left;
+}
+
+.quote-section {
+    background-color: #e5e7eb;
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+    font-style: italic;
+}
+
