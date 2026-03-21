@@ -44,6 +44,7 @@ a {
 .hero-section-mid {
     display: flex;
     flex-direction: column;
+    flex-shrink: 1;
 }
 
 .hero-section h1 {
@@ -52,13 +53,19 @@ a {
     font-family: 900;
 }
 
+.image-wrapper {
+    display: flex;
+    align-items: center;
+    flex-shrink: 3;
+}
+
 .hero-section img {
-    min-width: 0;
-    width: 50%;
+    max-width: 100%;
     height: auto;
+    display: block;
     box-shadow: 2px 4px 16px rgba(0,0,0,.06);
     border-radius: 15px;
-}
+} 
 
 button {
     flex-grow: 0;
@@ -143,3 +150,28 @@ cite {
     align-self: flex-end;
 }
 
+.action-section {
+    display: flex;
+    margin: 100px 300px 100px 300px;
+    background-color: #3882f6;
+    color: #f9faf8;
+    border-radius: 10px;
+    padding: 50px 125px 50px 125px;
+    font-weight: 900;
+    justify-content: space-between;
+}
+
+.action-section p {
+    font-weight: 400;
+    margin: 0;
+}
+
+.action-section button {
+    border: solid #e5e7eb;
+}
+
+.footer {
+    text-align: center;
+    font-size: 14px;
+    padding: 25px;
+}
