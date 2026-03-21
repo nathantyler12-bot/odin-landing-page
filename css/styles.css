@@ -97,6 +97,7 @@ button {
     display: flex;
     flex-direction: column;
     width: 150px;
+    font-size: 14px;
 }
 
 .card img {
@@ -117,9 +118,28 @@ button {
 
 .quote-section {
     background-color: #e5e7eb;
+    color: #1f2937;
+    display: flex;
+}
+
+blockquote {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     font-size: 36px;
     font-weight: 300;
-    color: #1f2937;
     font-style: italic;
+    margin: 100px 350px 100px 350px;
+}
+
+blockquote p {
+    margin: 0;
+}
+
+cite {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 900;
+    align-self: flex-end;
 }
 
